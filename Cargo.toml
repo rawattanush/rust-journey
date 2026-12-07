@@ -1,0 +1,22 @@
+[workspace]
+resolver = "3"
+members = [
+    "hello",
+    "labs/lab01-basics",
+    "labs/lab02-ownership",
+    "labs/lab03-structs",
+    "labs/lab04-enums",
+    "labs/lab05-collections",
+    "labs/lab06-errors",
+    "labs/lab07-generics-traits",
+    "labs/lab08-lifetimes",
+    "labs/lab09-iterators-closures",
+    "labs/lab10-smart-pointers",
+    "labs/lab11-threads",
+    "labs/lab12-trait-objects",
+]
+
+# Clippy in "pedantic" mode acts as a free senior reviewer.
+# Every crate in this workspace opts in with `[lints] workspace = true`.
+[workspace.lints.clippy]
+pedantic = { level = "warn", priority = -1 }

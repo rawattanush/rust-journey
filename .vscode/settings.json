@@ -1,0 +1,11 @@
+{
+    // Learning workspace: no AI completions. You are training your own brain.
+    "editor.inlineSuggest.enabled": false,
+    "github.copilot.enable": { "*": false },
+    "github.copilot.nextEditSuggestions.enabled": false,
+
+    // rust-analyzer shows clippy warnings as you type, not just compiler errors.
+    "rust-analyzer.check.command": "clippy",
+    "editor.formatOnSave": true,
+    "[rust]": { "editor.defaultFormatter": "rust-lang.rust-analyzer" }
+}
